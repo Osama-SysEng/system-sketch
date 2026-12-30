@@ -1,5 +1,7 @@
 # SystemSketch
 
+[العربية](README_AR.md)
+
 **Agent-ready diagrams, architecture maps, and explainers—with source-backed checks.** SystemSketch is a self-contained skill package for turning a request, Mermaid draft, or codebase into interactive HTML diagrams and one-page explanations.
 
 [![Version](https://img.shields.io/badge/version-0.1.0--dev.0-orange)](CHANGELOG.md) · [Apache-2.0](LICENSE) · [Upstream attribution](NOTICE)
