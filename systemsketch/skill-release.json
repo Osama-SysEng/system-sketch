@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "skillId": "systemsketch",
+  "channel": "development",
+  "version": "0.1.0-dev.0",
+  "source": {
+    "repository": "https://github.com/Osama-SysEng/system-sketch"
+  },
+  "updateManifestUrl": "https://raw.githubusercontent.com/Osama-SysEng/system-sketch/main/docs/skill-updates/systemsketch/stable.json"
+}

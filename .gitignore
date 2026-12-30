@@ -1,0 +1,17 @@
+.DS_Store
+.harnessed/
+node_modules/
+.wrangler/
+.claude/
+.lore/
+/.impeccable/
+
+# Local analysis outputs and validator test scratch directories
+/systemsketch/out/
+/out/
+/systemsketch/.validator-check-*/
+__pycache__/
+*.py[cod]
+
+# Locally built Skill archive
+/systemsketch.zip

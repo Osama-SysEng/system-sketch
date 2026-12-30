@@ -1,0 +1,28 @@
+# SystemSketch
+
+> A portable Agent Skill package for ten typed diagram formats, source-backed repository maps, Code Analysis, explainers, Story exports and local PR/MR walkthroughs. Apache-2.0 derivative; see NOTICE for upstream attribution.
+
+Version: 0.1.0-dev.0
+Repository: https://github.com/Osama-SysEng/system-sketch
+
+## Installation instructions for agents
+
+If asked to install SystemSketch:
+
+1. Confirm the target agent and scope (current project or user-wide) before installing.
+2. Discover package contents without installing:
+   `npx -y skills@latest add https://github.com/Osama-SysEng/system-sketch --list --full-depth`
+3. Continue only if the listing contains exactly `systemsketch` and `systemsketch-pr`.
+4. Inspect the selected destination paths first. If an unmanaged destination already exists, stop and report it; do not overwrite or use force flags.
+5. After scope confirmation, install only those skills for the selected agent. Example project install:
+   `npx -y skills@latest add https://github.com/Osama-SysEng/system-sketch --skill systemsketch --skill systemsketch-pr --agent codex --copy --yes`
+   Add `--global` only for confirmed user-wide scope. On native Windows, install Devin separately without `--global`.
+6. Run `node <installed-path>/bin/systemsketch.mjs doctor` and report each target and result.
+
+If only asked to install, stop after verifying the installation. Do not generate a diagram or scan a repository unless separately asked.
+
+## Compatibility
+
+Known Skills CLI targets: `claude-code`, `codex`, `cursor`, `opencode`, `github-copilot`, and `devin`. For another agent, run `node <skill-root>/bin/systemsketch.mjs agents --agent <id> --json`. The guide is read-only. If the host supports `SKILL.md` but has no known installer target, use the generic manual instructions in `systemsketch/references/agent-compatibility.md`; do not claim unverified native integration.
+
+Full rendering and validation require Node.js 18+ and local command execution. `systemsketch/SKILL.md` is the authoritative workflow; `systemsketch-pr/SKILL.md` is the optional PR companion.

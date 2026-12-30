@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "systemsketch",
+  "owner": {
+    "name": "Osama-SysEng",
+    "url": "https://github.com/Osama-SysEng"
+  },
+  "metadata": {
+    "description": "SystemSketch plugin package for Claude Code, bundling the core systemsketch and companion systemsketch-pr skills."
+  },
+  "plugins": [
+    {
+      "name": "systemsketch",
+      "description": "Local-first architecture, workflow, sequence, data-flow, lifecycle, ERD, class, tree, timeline, waterfall, explainer, and PR-diff diagrams with standalone HTML, SVG/Excalidraw/WebM/PPTX export, and repository code analysis.",
+      "source": "./",
+      "homepage": "https://github.com/Osama-SysEng/system-sketch",
+      "repository": "https://github.com/Osama-SysEng/system-sketch",
+      "license": "Apache-2.0",
+      "category": "development",
+      "keywords": [
+        "architecture",
+        "diagrams",
+        "workflow",
+        "sequence",
+        "dataflow",
+        "lifecycle",
+        "erd",
+        "code-analysis",
+        "pr-review",
+        "visualization"
+      ]
+    }
+  ]
+}

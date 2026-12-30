@@ -1,0 +1,45 @@
+{
+  "name": "@Osama-SysEng/system-sketch-dsh",
+  "version": "1.3.0",
+  "description": "Opt-in DeepSeek Harness Skill-only bundle for the SystemSketch architecture-diagram skill.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "release.json"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-skill",
+    "architecture-diagram"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Osama-SysEng/system-sketch.git",
+    "directory": "integrations/deepseek-harness"
+  },
+  "homepage": "https://github.com/Osama-SysEng/system-sketch/tree/main/integrations/deepseek-harness",
+  "bugs": "https://github.com/Osama-SysEng/system-sketch/issues",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
